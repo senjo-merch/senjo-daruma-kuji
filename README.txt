@@ -1,0 +1,1 @@
+GitHub Pages: ZIPを解凍し、index.html、manifest.json、sw.js、icon-192.png、icon-512.pngをリポジトリのルートにアップロード。Settings > Pages > Deploy from a branch > main / (root) > Save。公開URLをChromeで開き、メニューからアプリをインストール。初期PIN 1234。初回はオンラインで開き、機内モードで再起動を確認。本番前に通常ブラウザで保存を確認。旧HTMLのデータは引き継がれません。
